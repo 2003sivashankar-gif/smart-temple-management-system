@@ -1,0 +1,862 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+
+    min-height: 100%;
+}
+
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background: #fff8f0;
+
+    color: #5f5045;
+}
+
+
+/* =====================================================
+   MAIN PAGE
+===================================================== */
+
+.register-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    background:
+        linear-gradient(
+            rgba(255, 249, 242, 0.90),
+            rgba(255, 245, 236, 0.94)
+        ),
+        url("https://png.pngtree.com/thumb_back/fh260/background/20251101/pngtree-a-grand-hindu-temple-with-intricate-carvings-and-towering-gopuram-under-image_20184437.webp");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.register-navbar {
+    width: 100%;
+
+    min-height: 60px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 24px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-top: 3px solid #80500f;
+
+    border-bottom: 1px solid #ead8c6;
+
+    box-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.08);
+
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   TEMPLE LOGO
+===================================================== */
+
+.temple-logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+
+.temple-logo-icon {
+    font-size: 22px;
+
+    line-height: 1;
+}
+
+
+.temple-logo h2 {
+    color: #7d4708;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 18px;
+}
+
+
+.temple-logo p {
+    color: #999;
+
+    font-size: 8px;
+
+    line-height: 12px;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.nav-menu {
+    display: flex;
+
+    align-items: center;
+
+    gap: 23px;
+}
+
+
+.nav-menu a {
+    color: #665e58;
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+
+.nav-menu a:hover {
+    color: #9b560d;
+}
+
+
+.nav-menu a.active {
+    color: #8c4d06;
+
+    font-weight: 600;
+
+    border-bottom: 2px solid #e18412;
+
+    padding-bottom: 6px;
+}
+
+
+.nav-icon {
+    font-size: 15px;
+
+    cursor: pointer;
+
+    color: #85500f;
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.register-main {
+    width: 100%;
+
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    padding: 38px 20px 42px;
+}
+
+
+/* =====================================================
+   REGISTER CARD
+===================================================== */
+
+.register-card {
+    width: 100%;
+
+    max-width: 700px;
+
+    background: rgba(255, 255, 255, 0.98);
+
+    border-radius: 13px;
+
+    padding: 31px 35px;
+
+    border: 1px solid rgba(225, 205, 184, 0.7);
+
+    box-shadow:
+        0 8px 30px rgba(90, 55, 25, 0.12);
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.register-heading {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+
+.heading-icon {
+    font-size: 23px;
+
+    margin-bottom: 5px;
+}
+
+
+.register-heading h1 {
+    color: #70513a;
+
+    font-size: 19px;
+
+    font-weight: 500;
+
+    margin-bottom: 6px;
+}
+
+
+.register-heading p {
+    color: #9a938d;
+
+    font-size: 11px;
+
+    line-height: 18px;
+}
+
+
+/* =====================================================
+   FORM
+===================================================== */
+
+.register-form {
+    width: 100%;
+}
+
+
+/* =====================================================
+   FORM SECTION
+===================================================== */
+
+.form-section {
+    width: 100%;
+
+    margin-bottom: 22px;
+}
+
+
+.section-title {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding-bottom: 8px;
+
+    margin-bottom: 14px;
+
+    border-bottom: 1px solid #ead9c8;
+}
+
+
+.section-title span {
+    font-size: 15px;
+}
+
+
+.section-title h3 {
+    color: #a4631b;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   INPUT GROUP
+===================================================== */
+
+.input-group {
+    width: 100%;
+
+    margin-bottom: 13px;
+}
+
+
+.input-group label {
+    display: block;
+
+    color: #756960;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    margin-bottom: 5px;
+}
+
+
+.input-group label span {
+    color: #dc7013;
+
+    margin-left: 3px;
+}
+
+
+/* =====================================================
+   INPUTS
+===================================================== */
+
+.input-group input,
+.input-group select {
+    display: block;
+
+    width: 100%;
+
+    height: 38px;
+
+    padding: 0 11px;
+
+    border: 1px solid #e7d7c8;
+
+    border-radius: 7px;
+
+    background: #fafafa;
+
+    color: #51473f;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 11px;
+
+    outline: none;
+
+    cursor: text;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.input-group select {
+    cursor: pointer;
+
+    appearance: auto;
+}
+
+
+.input-group input::placeholder {
+    color: #aaa;
+
+    opacity: 1;
+}
+
+
+.input-group input:hover,
+.input-group select:hover {
+    border-color: #d8bfa8;
+
+    background: #fff;
+}
+
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #c77a2b;
+
+    background: #fff;
+
+    box-shadow:
+        0 0 0 2px rgba(199, 122, 43, 0.10);
+}
+
+
+/* =====================================================
+   TWO COLUMN
+===================================================== */
+
+.two-column {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 17px;
+}
+
+
+/* =====================================================
+   INFO BOX
+===================================================== */
+
+.info-box {
+    width: 100%;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    margin-top: 3px;
+
+    padding: 11px 12px;
+
+    background: #fff3e7;
+
+    border: 1px solid #f0d8c2;
+
+    border-radius: 8px;
+}
+
+
+.info-icon {
+    font-size: 14px;
+
+    flex-shrink: 0;
+}
+
+
+.info-box p {
+    color: #9a704d;
+
+    font-size: 10px;
+
+    line-height: 15px;
+}
+
+
+/* =====================================================
+   TERMS
+===================================================== */
+
+.terms {
+    width: 100%;
+
+    margin: 4px 0 17px;
+}
+
+
+.terms label {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #777;
+
+    font-size: 10px;
+
+    cursor: pointer;
+}
+
+
+.terms input {
+    width: 14px;
+
+    height: 14px;
+
+    margin: 0;
+
+    padding: 0;
+
+    accent-color: #e47c0b;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+
+.terms a {
+    color: #a05b11;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    margin-left: 3px;
+}
+
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   REGISTER BUTTON
+===================================================== */
+
+.register-btn {
+    display: block;
+
+    width: 185px;
+
+    height: 38px;
+
+    margin: 0 auto;
+
+    border: none;
+
+    border-radius: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #ff9700,
+        #f47700
+    );
+
+    color: white;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 12px rgba(235, 119, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.register-btn:hover {
+    background: linear-gradient(
+        135deg,
+        #f88e00,
+        #e96d00
+    );
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 16px rgba(235, 119, 0, 0.32);
+}
+
+
+.register-btn:active {
+    transform: translateY(0);
+}
+
+
+.register-btn:disabled {
+    background: #bdbdbd;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* =====================================================
+   LOGIN LINK
+===================================================== */
+
+.login-link {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 4px;
+
+    margin-top: 15px;
+
+    font-size: 10px;
+}
+
+
+.login-link span {
+    color: #888;
+}
+
+
+.login-link a {
+    color: #98530b;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.register-footer {
+    width: 100%;
+
+    min-height: 65px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 10px 23px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-top: 1px solid #e4d8cd;
+
+    flex-shrink: 0;
+}
+
+
+/* Footer left */
+
+.footer-left h4 {
+    color: #8c4d08;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    margin-bottom: 3px;
+}
+
+
+.footer-left p {
+    color: #888;
+
+    font-size: 9px;
+}
+
+
+/* Footer links */
+
+.footer-links {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.footer-links a {
+    color: #665f59;
+
+    font-size: 9px;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+}
+
+
+.footer-links a:hover {
+    color: #a35c0c;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 800px) {
+
+    .register-navbar {
+        padding: 0 16px;
+    }
+
+
+    .nav-menu {
+        gap: 14px;
+    }
+
+
+    .register-card {
+        max-width: 650px;
+
+        padding: 28px;
+    }
+
+
+    .footer-links {
+        gap: 12px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 650px) {
+
+    .register-navbar {
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 10px;
+
+        padding: 12px 15px;
+    }
+
+
+    .temple-logo {
+        justify-content: center;
+
+        text-align: center;
+    }
+
+
+    .nav-menu {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 13px;
+    }
+
+
+    .register-main {
+        padding: 25px 12px;
+    }
+
+
+    .register-card {
+        width: 100%;
+
+        padding: 25px 20px;
+
+        border-radius: 10px;
+    }
+
+
+    .register-heading h1 {
+        font-size: 17px;
+    }
+
+
+    .two-column {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+
+    .terms label {
+        justify-content: flex-start;
+
+        align-items: flex-start;
+
+        line-height: 15px;
+    }
+
+
+    .register-btn {
+        width: 100%;
+
+        max-width: 250px;
+    }
+
+
+    .register-footer {
+        flex-direction: column;
+
+        justify-content: center;
+
+        text-align: center;
+
+        padding: 15px;
+    }
+
+
+    .footer-links {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 10px 15px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .register-card {
+        padding: 20px 15px;
+    }
+
+
+    .nav-menu {
+        gap: 9px;
+    }
+
+
+    .nav-menu a {
+        font-size: 10px;
+    }
+
+
+    .register-heading h1 {
+        font-size: 16px;
+    }
+
+}

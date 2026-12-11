@@ -1,0 +1,172 @@
+.admin-layout{
+
+    display:flex;
+
+    min-height:100vh;
+
+    background:#fff8ed;
+
+}
+
+
+
+/* Area beside sidebar */
+
+.main-content{
+
+    flex:1;
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    min-height:100vh;
+
+}
+
+
+
+
+
+/* Dashboard content */
+
+.dashboard{
+
+    padding:40px;
+
+    overflow-y:auto;
+
+}
+
+
+
+
+
+.dashboard h1{
+
+    color:#b85b00;
+
+    font-size:35px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.dashboard p{
+
+    color:#555;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* Dashboard cards */
+
+.dashboard-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-top:40px;
+
+    padding-bottom:40px;
+
+}
+
+
+
+
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    min-height:150px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+
+
+.card h2{
+
+    color:#b85b00;
+
+}
+
+
+
+.card p{
+
+    color:#666;
+
+}
+
+
+
+
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    transition:.3s;
+
+}
+
+
+
+
+
+/* Laptop screen adjustment */
+
+@media(max-width:1200px){
+
+
+    .dashboard-cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+
+
+@media(max-width:700px){
+
+
+    .main-content{
+
+        margin-left:0;
+
+        width:100%;
+
+    }
+
+
+    .dashboard-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

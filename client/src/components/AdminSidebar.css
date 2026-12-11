@@ -1,0 +1,105 @@
+.admin-sidebar{
+
+    width:260px;
+
+    height:100vh;
+
+    background:#8B4513;
+
+    color:white;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    padding:20px;
+
+}
+
+
+
+.sidebar-logo{
+
+    text-align:center;
+
+    padding-bottom:25px;
+
+    border-bottom:1px solid rgba(255,255,255,.3);
+
+}
+
+
+
+.sidebar-logo h2{
+
+    margin-top:10px;
+
+}
+
+
+
+.admin-sidebar ul{
+
+    list-style:none;
+
+    padding:20px 0;
+
+}
+
+
+
+.admin-sidebar li{
+
+    margin-bottom:15px;
+
+}
+
+
+
+.admin-sidebar a{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:center;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px;
+
+    border-radius:8px;
+
+}
+
+
+
+.admin-sidebar a:hover{
+
+    background:#A0522D;
+
+}
+
+
+
+.sidebar-logout{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#C0392B;
+
+    border:none;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}

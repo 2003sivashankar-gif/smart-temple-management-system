@@ -1,0 +1,55 @@
+.staff-sidebar{
+
+width:260px;
+
+height:100vh;
+
+background:#00695c;
+
+color:white;
+
+position:fixed;
+
+padding:20px;
+
+}
+
+
+.staff-sidebar a{
+
+color:white;
+
+text-decoration:none;
+
+display:flex;
+
+gap:15px;
+
+padding:12px;
+
+border-radius:8px;
+
+}
+
+
+.staff-sidebar a:hover{
+
+background:#00897b;
+
+}
+
+
+.staff-sidebar ul{
+
+list-style:none;
+
+padding:20px 0;
+
+}
+
+
+.staff-sidebar li{
+
+margin-bottom:15px;
+
+}
