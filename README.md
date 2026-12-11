@@ -1,58 +1,16 @@
-# Thirunelvely Muthumarri Amman AI-Based Smart Temple Management System
+# React + Vite
 
-## Overview
-The Thirunelvely Muthumarri Amman AI-Based Smart Temple Management System is a comprehensive web-based application designed to streamline the management of temple activities. This system incorporates various features to enhance user experience and operational efficiency.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features
-- **User Management**: Admins can manage user accounts, including creation, editing, and deletion of users.
-- **Devotee Management**: Manage devotee records, allowing for easy addition, modification, and removal of devotees.
-- **Donation Management**: Track and manage donations, including donor information and donation history.
-- **Event Scheduling**: Schedule and manage temple events, ensuring proper organization and communication.
-- **Inventory Management**: Keep track of temple inventory, including resources and supplies.
-- **AI Resource Recommendation**: Utilize AI to provide recommendations for resource allocation and management.
-- **AI Donation Forecasting**: Predict future donation trends using AI algorithms to assist in financial planning.
-- **Reports**: Generate various reports related to temple activities, donations, and events for better insights.
-- **Dashboard**: A centralized dashboard providing an overview of key metrics and activities within the temple.
+Currently, two official plugins are available:
 
-## Technology Stack
-- **Frontend**: React, TypeScript, Vite
-- **Backend**: Node.js, Express, TypeScript
-- **Database**: Prisma with a relational database (e.g., PostgreSQL)
-- **State Management**: Redux for managing application state
-- **Styling**: CSS for styling components
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Installation
-1. Clone the repository:
-   ```
-   git clone <repository-url>
-   ```
-2. Navigate to the project directory:
-   ```
-   cd thirunelvely-muthumarri-amman-smart-temple-management-system
-   ```
-3. Install dependencies for both client and server:
-   ```
-   cd client && npm install
-   cd ../server && npm install
-   ```
-4. Set up environment variables by copying the example files:
-   ```
-   cp .env.example .env
-   ```
-5. Run the application:
-   - For the client:
-     ```
-     cd client
-     npm run dev
-     ```
-   - For the server:
-     ```
-     cd server
-     npm run start
-     ```
+## React Compiler
 
-## Contributing
-Contributions are welcome! Please submit a pull request or open an issue for any enhancements or bug fixes.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## License
-This project is licensed under the MIT License. See the LICENSE file for more details.
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
